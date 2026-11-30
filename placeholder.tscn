@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://w10poawjlluj"]
+
+[ext_resource type="Texture2D" uid="uid://dlyn4ryprj0d6" path="res://BoatTitle.png" id="1_a3njk"]
+
+[node name="Node2D" type="Node2D" unique_id=1208615839]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1088701450]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1906315862]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1365498903]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_a3njk")
+metadata/_edit_use_anchors_ = true
