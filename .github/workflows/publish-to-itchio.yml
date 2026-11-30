@@ -10,7 +10,7 @@ jobs:
     steps:
     - id: step1
       run: |
-        echo "test=$(curl -H 'Authorization: Bearer ${{ secrets.GH_CREDENTIALS }}' --location 'https://api.github.com/repos/KieferSivitz/VampireAscension/releases/latest' | jq -r .name)" >> $GITHUB_OUTPUT
+        echo "test=$(curl -H 'Authorization: Bearer ${{ secrets.GH_CREDENTIALS }}' --location 'https://api.github.com/repos/KieferSivitz/BOAT/releases/latest' | jq -r .name)" >> $GITHUB_OUTPUT
   release_html:
     runs-on: ubuntu-latest
     needs: setup_job
