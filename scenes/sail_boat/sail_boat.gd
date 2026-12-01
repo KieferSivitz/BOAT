@@ -1,0 +1,57 @@
+extends CharacterBody2D
+
+@export
+var wind_velocity: Vector2 = Vector2()
+@export
+var sail_speed: float = 10.0
+@export 
+var steer_speed: float = 1.0
+
+var anchored: bool = true
+var heading: Vector2 = Vector2.UP
+
+func get_wind_strength() -> float:
+    var angle = wind_velocity.angle_to(heading)
+    return (cos(angle) / 2) + 0.5
+
+func get_heading() -> Vector2:
+    return heading
+
+func is_anchored() -> bool:
+    return anchored
+
+func _physics_process(_delta: float) -> void:
+    if Input.is_action_pressed("steer-left"):
+        self.rotate(-steer_speed * _delta)
+    if Input.is_action_pressed("steer-right"):
+        self.rotate(steer_speed * _delta)
+
+    heading = Vector2.UP.rotated(self.rotation)
+
+    if not anchored:
+        self.velocity = heading * get_wind_strength() * sail_speed * wind_velocity.length()
+        var _collision = move_and_slide()
+    
+    if self.velocity.length() > 1.0:
+        $SternWake.set_emitting(true)
+    else:
+        $SternWake.set_emitting(false)
+
+func _input(_event: InputEvent) -> void:
+    if _event is InputEventAction:
+        return
+    
+    for action in ["lower-anchor", "raise-anchor"]:
+        if _event.is_action_pressed(action):
+            var action_event = InputEventAction.new()
+            action_event.action = action
+            action_event.pressed = true
+            Input.parse_input_event(action_event)
+
+func _unhandled_input(_event: InputEvent) -> void:
+    if _event is InputEventAction:
+        match _event.action:
+            "lower-anchor":
+                anchored = true
+            "raise-anchor":
+                anchored = false
