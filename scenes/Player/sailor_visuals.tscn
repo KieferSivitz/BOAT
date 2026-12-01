@@ -1,0 +1,248 @@
+[gd_scene format=4 uid="uid://cqelddos0v7w0"]
+
+[sub_resource type="Animation" id="Animation_6ecf3"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [2]
+}
+
+[sub_resource type="Animation" id="Animation_fbpon"]
+length = 12.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3, 6, 9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [2, 2, 2, 2]
+}
+
+[sub_resource type="Animation" id="Animation_ko6nt"]
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [5, 5, 5, 5]
+}
+
+[sub_resource type="Animation" id="Animation_nuqv6"]
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [1, 1, 1, 1]
+}
+
+[sub_resource type="Animation" id="Animation_gdqma"]
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [4, 4, 4, 4]
+}
+
+[sub_resource type="Animation" id="Animation_om8bf"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [3]
+}
+
+[sub_resource type="Animation" id="Animation_blp2n"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_gq6oe"]
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [2, 2, 2, 2]
+}
+
+[sub_resource type="Animation" id="Animation_76jn0"]
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [5, 5, 5, 5]
+}
+
+[sub_resource type="Animation" id="Animation_bljlt"]
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [1, 1, 1, 1]
+}
+
+[sub_resource type="Animation" id="Animation_fio6x"]
+length = 0.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [4, 4, 4, 4]
+}
+
+[sub_resource type="Animation" id="Animation_8p8op"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_vyqjp"]
+_data = {
+&"D": SubResource("Animation_6ecf3"),
+&"Idle_D": SubResource("Animation_fbpon"),
+&"Idle_L": SubResource("Animation_ko6nt"),
+&"Idle_R": SubResource("Animation_nuqv6"),
+&"Idle_U": SubResource("Animation_gdqma"),
+&"L": SubResource("Animation_om8bf"),
+&"R": SubResource("Animation_blp2n"),
+&"Run_D": SubResource("Animation_gq6oe"),
+&"Run_L": SubResource("Animation_76jn0"),
+&"Run_R": SubResource("Animation_bljlt"),
+&"Run_U": SubResource("Animation_fio6x"),
+&"U": SubResource("Animation_8p8op")
+}
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_emmfd"]
+_data = PackedByteArray("AAADAAUAAAABAAAAwAAAAIAAAAC4AgAAUklGRrACAABXRUJQVlA4TKMCAAAvv8AfEIegNACQhpkgkfiAZLX7/w0eoDesNxRFktRc5pkV4AcHeMEWAnCDhaQ0AJCGkaER6bjP8Abv9hKTTec/AMD/vxaTDrA4Do+dY/ursliV+ap6V6MN7Uxnhrm3GAskSbIdtg3x6B8I+h+w739c4gObEbJVRP8duI2kSKnuY6gc/uH6bhlLIVHKud5mPYVrLvUU6VBv65sYtH0T8d5c7fIEK659b/HeXG2yuPa9Jd77fHQmPdVO4Gck3Jv82oIXL1k4z9u2xe0jOM77rtVsbV3rjfzrwHuH7bwtbgB/ZkmtjlClzSldhHfYJoF4361u0m7kTKtVS4qI3ndsJuYxMvulplaPiPJ6QE6WV5mly3OaobYcjtnbH9ydwiNi9n7ApraaFzpKeF5olnDeVtNpE0ataSTO2+2JY94a3VL64MSXXId6q4wlRZj4eHh66+K9MeuSIsxcRSOV13WktyI0UhSBmWvzquPeEL7+bzvGbByh/nCkt6SfFPKb/zsntea8//5Y7/db8/LrQntr9j7W213z8gsVn9oneytfjhaftXnv/36+/vPtg38sSiGxlHO9pZ4icad6itmh3uqbCNq+ifHeXO3yBCtu+952oLcmJWXC7WaO89bx6APYfW4wNr0TqDfHEvDibQz1Phfb7icAFxfBHW33v9Pi5r2Z0dq6InhrtqQ1v2lvhqIltTak9922uU/01qtEhNeaayOz3xO95e4P3lqrH8AHeGPFfTKPodntod5Sql0r19sydqz3pRxOe3RL6UO4Nyc+xsMYoihjSRHujVFKql6EWaukTHPeGzXXoIhQPp4NYG+OrohwdQxf/7c9BHuTN5m1f8W11k+KJNyb4y3p/UZ7v/Heyr1Rcbi2u+T+Ad5kJNG1n8s/wPu7cS4A")
+size_override = Vector2(192, 128)
+
+[node name="SailorVisuals" type="Node2D" unique_id=959556248]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=401234578]
+root_node = NodePath("../Sprite2D")
+libraries/ = SubResource("AnimationLibrary_vyqjp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=41016767]
+texture_filter = 1
+texture = SubResource("PortableCompressedTexture2D_emmfd")
+hframes = 3
+vframes = 2
+frame = 5
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 0,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "AnimationPlayer",
+"scale": "1.0",
+"slice": "",
+"source": "res://assets/Sprites/Player/Player.aseprite",
+"source_uid": 9179099201253111668
+}
+metadata/_aseprite_wizard_source_file_hash_ = "acf14b93fd7368df4e7377cfb191fed8"
