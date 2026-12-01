@@ -1,0 +1,178 @@
+[gd_scene format=4 uid="uid://jy5kkibyjccd"]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_o0bv6"]
+_data = PackedByteArray("AAADAAUAAAABAAAAAAEAAAABAABMAQAAUklGRkQBAABXRUJQVlA4TDgBAAAv/8A/EA8ww+M+mvMf8IBbW3vbBjgKKDkCRuFowGgYBSOwVODBV0AOz5+zXUT0fwLCV7FGqifqkqlRKAlq0oHpUmI2aWEuUvbapZUZUvGSJKs6Rac2HZz6lJy2aXnPLlN22qfVaUzFSQ+N6qP4NpqeecAWbMXEHbCMFUwRS1jGCibugCVswbLdihU7+UW7g120C27FbsWy3YIl7IAFqmAZS1ikSqAydsACtWILdnid1/379/1f9TD+n9D0zMPrbNiOiWrYBRtUFdWxCzYwUQ3r2IZd7HZs2Mmt2jW7ahf8ht2OXew2rGMNC9zALljHKhYGdsEaFrgd27CGveKjYDSm4rRPq9Nlyk7btLxnfUpObTo41Sk6hSlYDal47dLKXKTstUkL06XENOnABCnAo1CXTPVE1Uh94gE=")
+size_override = Vector2(256, 256)
+
+[sub_resource type="Animation" id="Animation_4nkhr"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_wwgo6"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_s03lp"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_i6qxo"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_nnaws"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [2]
+}
+
+[sub_resource type="Animation" id="Animation_m6li1"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [2]
+}
+
+[sub_resource type="Animation" id="Animation_bv4fd"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [3]
+}
+
+[sub_resource type="Animation" id="Animation_kvkru"]
+length = 0.1
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [3]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xdjmo"]
+_data = {
+&"E": SubResource("Animation_4nkhr"),
+&"N": SubResource("Animation_wwgo6"),
+&"NE": SubResource("Animation_s03lp"),
+&"NW": SubResource("Animation_i6qxo"),
+&"S": SubResource("Animation_nnaws"),
+&"SE": SubResource("Animation_m6li1"),
+&"SW": SubResource("Animation_bv4fd"),
+&"W": SubResource("Animation_kvkru")
+}
+
+[node name="BoatVisuals" type="Node2D" unique_id=1226310987]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=594896586]
+texture_filter = 1
+texture = SubResource("PortableCompressedTexture2D_o0bv6")
+hframes = 2
+vframes = 2
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 0,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "AnimationPlayer",
+"scale": "1.0",
+"slice": "",
+"source": "res://assets/Sprites/Boat/Boat.aseprite",
+"source_uid": 3390782940126868427
+}
+metadata/_aseprite_wizard_source_file_hash_ = "f14c6071d6d6d2da230dd1ec71735d18"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1430820190]
+libraries/ = SubResource("AnimationLibrary_xdjmo")
