@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c1wv75wcavpvg"]
+
+[ext_resource type="TileSet" uid="uid://cvk8brjau0lua" path="res://Assets/tilesets/island.tres" id="1_qe3xj"]
+
+[node name="Ocean" type="TileMapLayer" unique_id=1502794329]
+tile_set = ExtResource("1_qe3xj")

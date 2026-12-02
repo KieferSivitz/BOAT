@@ -31,7 +31,8 @@ enabled=PackedStringArray("res://addons/AsepriteWizard/plugin.cfg")
 folder_colors={
 "res://Assets/Sprites/": "purple",
 "res://Assets/Sprites/Boat/": "orange",
-"res://Assets/Sprites/Player/": "teal"
+"res://Assets/Sprites/Player/": "teal",
+"res://Assets/tilesets/": "blue"
 }
 
 [physics]
@@ -40,6 +41,7 @@ folder_colors={
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
