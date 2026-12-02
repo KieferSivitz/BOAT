@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://452ggb82ic"
+path="res://.godot/imported/sand.aseprite-c36c9470a0c40090fa453abb3f1d9dcc.res"
+
+[deps]
+
+source_file="res://tiles/sand.aseprite"
+dest_files=["res://.godot/imported/sand.aseprite-c36c9470a0c40090fa453abb3f1d9dcc.res"]
+
+[params]
+
