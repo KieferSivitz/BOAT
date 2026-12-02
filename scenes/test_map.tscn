@@ -30,6 +30,7 @@ text = "Anchored:"
 
 [node name="SailBoat" parent="." unique_id=1596467102 instance=ExtResource("1_6ulkd")]
 motion_mode = 1
-wind_velocity = Vector2(0, 10)
+wind_velocity = Vector2(0, 100)
+boat_mass = 1.0
 
 [node name="Camera2D" type="Camera2D" parent="SailBoat" unique_id=1214960812]
