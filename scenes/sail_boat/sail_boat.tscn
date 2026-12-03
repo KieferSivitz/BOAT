@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dvjvxc65533r8"]
+
+[ext_resource type="Script" uid="uid://dsaxy6ke3pvyr" path="res://scenes/sail_boat/sail_boat.gd" id="1_0f8tw"]
+[ext_resource type="PackedScene" uid="uid://jy5kkibyjccd" path="res://scenes/player/boat_visuals.tscn" id="2_n44nv"]
+[ext_resource type="Texture2D" uid="uid://chniakvbg3gqp" path="res://assets/particles/bubble_particle.png" id="3_1f7m8"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cswt3"]
+radius = 50.0
+height = 150.0
+
+[node name="SailBoat" type="CharacterBody2D" unique_id=1596467102]
+script = ExtResource("1_0f8tw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=884792905]
+shape = SubResource("CapsuleShape2D_cswt3")
+
+[node name="BoatVisuals" parent="." unique_id=1226310987 instance=ExtResource("2_n44nv")]
+
+[node name="SternWake" type="CPUParticles2D" parent="." unique_id=1172341438]
+position = Vector2(0, 57)
+amount = 5
+texture = ExtResource("3_1f7m8")
+direction = Vector2(0, 1)
+gravity = Vector2(0, 0)
+initial_velocity_min = 1.0
+initial_velocity_max = 5.0
