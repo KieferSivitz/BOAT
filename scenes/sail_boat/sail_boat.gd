@@ -8,11 +8,8 @@ var sail_factor: float = 1.0
 var steer_speed: float = 1.0
 @export
 var boat_mass: float = 10.0
-@export
-var boat_accel: float = 10.0
 
 var anchored: bool = true
-# var heading: Vector2 = Vector2.UP
 
 func get_heading() -> Vector2:
     return Vector2.UP.rotated(self.rotation)
@@ -30,13 +27,15 @@ func _physics_process(_delta: float) -> void:
     if Input.is_action_pressed("steer-right"):
         self.rotate(steer_speed * _delta)
 
-    # velocity should follow the boat's heading
-    self.velocity = self.velocity.rotated(self.rotation)
+    self.velocity = get_heading() * self.velocity.length()
+    var wind_vector = get_heading() * get_wind_strength() * sail_factor * wind_velocity.length() 
 
     if not anchored:
-        var wind_vector = get_heading() * get_wind_strength() * sail_factor * wind_velocity.length() 
-        self.velocity = wind_vector # works but has no accel or deccel
-        var _collision = move_and_slide()
+        self.velocity = self.velocity.slerp(wind_vector, 0.01)
+    else:
+        self.velocity = self.velocity.slerp(Vector2(), 0.01)
+
+    var _collision = move_and_slide()
     
     if self.velocity.length_squared() > 1.0:
         $SternWake.set_emitting(true)

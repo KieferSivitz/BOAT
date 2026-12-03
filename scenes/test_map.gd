@@ -8,6 +8,6 @@ func _process(_delta: float) -> void:
 	var wind_vector: Vector2 = boat.wind_velocity
 
 	$CanvasLayer/DebugGUI/Heading.set_text("Heading: %v" % heading)
-	$CanvasLayer/DebugGUI/SailVector.set_text("Sail: %v" % sail_vector)
+	$CanvasLayer/DebugGUI/SailVector.set_text("Sail: %s" % sail_vector.length())
 	$CanvasLayer/DebugGUI/WindVector.set_text("Wind: %v" % wind_vector)
 	$CanvasLayer/DebugGUI/Anchored.set_text("Anchored: %s" % anchored)
