@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="BOAT GAME"
-run/main_scene="res://placeholder.tscn"
+run/main_scene="uid://cl5rok20estl"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

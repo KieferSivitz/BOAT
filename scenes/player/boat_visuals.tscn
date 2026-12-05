@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://jy5kkibyjccd"]
 
-[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_o0bv6"]
-_data = PackedByteArray("AAADAAUAAAABAAAAAAEAAAABAABMAQAAUklGRkQBAABXRUJQVlA4TDgBAAAv/8A/EA8ww+M+mvMf8IBbW3vbBjgKKDkCRuFowGgYBSOwVODBV0AOz5+zXUT0fwLCV7FGqifqkqlRKAlq0oHpUmI2aWEuUvbapZUZUvGSJKs6Rac2HZz6lJy2aXnPLlN22qfVaUzFSQ+N6qP4NpqeecAWbMXEHbCMFUwRS1jGCibugCVswbLdihU7+UW7g120C27FbsWy3YIl7IAFqmAZS1ikSqAydsACtWILdnid1/379/1f9TD+n9D0zMPrbNiOiWrYBRtUFdWxCzYwUQ3r2IZd7HZs2Mmt2jW7ahf8ht2OXew2rGMNC9zALljHKhYGdsEaFrgd27CGveKjYDSm4rRPq9Nlyk7btLxnfUpObTo41Sk6hSlYDal47dLKXKTstUkL06XENOnABCnAo1CXTPVE1Uh94gE=")
-size_override = Vector2(256, 256)
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_kql18"]
+_data = PackedByteArray("AAADAAUAAAABAAAAYAAAAGAAAAB8AgAAUklGRnQCAABXRUJQVlA4TGgCAAAvX8AXEF+gJgDQhP6BKOAlePn4ZJJETSQpDIN/K7jJqaTDAY2ZgEnGTf8MvGYwihcNfOc/AADA/6cx/BZ1xUgybtjeqy2kAbnWtrdtA9wB4F4mcfWkQ9fdKWujjjLC5TdyAyojXHB+jenBnr5FK+4OJAHoV1sj+g/BkSRJTRTq5qbAnk8wighGHcWpSU79fU02xReArGMar6MhIMRiI3z+QyiZUaUopt6b/94fFTzdqQvP05dOUfgmX2wkda8BKp6xm3KWuIaQ7TTf5ueuC7UeT5kuvGIBzfBGRKL/JyRvxDrR/9sNlifrXGDrXGQiPBfiQQPYIKePUXl9HrM9Zvvs4KvL7GM+uMz+iEjcB8AudJ8f/8bDb5R9ugghfU7ZR1P3cePhcPguv88cBund9Jb0bvWAAPaWsI85RW37lrKPLrF/i4R9BEJ5bfcYXR9mECxyyj7CIEpG2YcJKVl+nzUbQU5xapKcWWSyjmm8juiDoI7FOpxwSMpRTH07NKNT+IhDmh3lOc3tdUWG8EYzKTnFy8RpWZabMqRblpucgHqY4OTl5eVxeQ1wuhk3jYptDP7gd4Q6pzz2fxVdh9GN7+3kV0xi5d3Wd3D3C75CM5u55y56G4KvoFt24odGPKFRdouxKF0bBJHwmC/OfHB56AZTT03fW0KpBADcnEmPB/EbY+cSRE/XT8Hv2JIeNozUmuCkX4XcAvS2WZ7UqqpqW4a8qqptnvDK1Tcu6jL55yIFdRjnnM2QHEDPknJuOHQXCzzUEwYPtDQt0QuXco8R0s/hFCkxA8ogpySMMpKRRijJiKP4ohNslYUB")
+size_override = Vector2(96, 96)
 
 [sub_resource type="Animation" id="Animation_4nkhr"]
 length = 0.1
@@ -17,7 +17,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [1]
+"values": [2]
 }
 
 [sub_resource type="Animation" id="Animation_wwgo6"]
@@ -33,7 +33,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [0]
+"values": [1]
 }
 
 [sub_resource type="Animation" id="Animation_s03lp"]
@@ -81,7 +81,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [2]
+"values": [3]
 }
 
 [sub_resource type="Animation" id="Animation_m6li1"]
@@ -97,7 +97,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [2]
+"values": [0]
 }
 
 [sub_resource type="Animation" id="Animation_bv4fd"]
@@ -113,7 +113,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [3]
+"values": [0]
 }
 
 [sub_resource type="Animation" id="Animation_kvkru"]
@@ -129,7 +129,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [3]
+"values": [0]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xdjmo"]
@@ -148,10 +148,12 @@ _data = {
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=594896586]
 texture_filter = 1
-texture = SubResource("PortableCompressedTexture2D_o0bv6")
+texture = SubResource("PortableCompressedTexture2D_kql18")
 hframes = 2
 vframes = 2
+frame = 1
 metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
 "pending_changes": {}
 }
 metadata/_aseprite_wizard_config_ = {
@@ -165,14 +167,14 @@ metadata/_aseprite_wizard_config_ = {
 "o_ex_p": "",
 "o_folder": "",
 "o_name": "",
-"only_visible": false,
+"only_visible": true,
 "player": "AnimationPlayer",
 "scale": "1.0",
 "slice": "",
-"source": "res://assets/Sprites/Boat/Boat.aseprite",
-"source_uid": 3390782940126868427
+"source": "res://Assets/Sprites/Boat/BoatSmaller.aseprite",
+"source_uid": 6541709398001429877
 }
-metadata/_aseprite_wizard_source_file_hash_ = "f14c6071d6d6d2da230dd1ec71735d18"
+metadata/_aseprite_wizard_source_file_hash_ = "40f914c671cee326e883e279ac9c6210"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1430820190]
 libraries/ = SubResource("AnimationLibrary_xdjmo")
