@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://dsaxy6ke3pvyr" path="res://scenes/sail_boat/sail_boat.gd" id="1_0f8tw"]
 [ext_resource type="PackedScene" uid="uid://jy5kkibyjccd" path="res://scenes/player/boat_visuals.tscn" id="2_n44nv"]
-[ext_resource type="Texture2D" uid="uid://b3xjt80u476g8" path="res://Assets/particles/bubble_particle.png" id="3_1f7m8"]
-[ext_resource type="Texture2D" uid="uid://bw5jbp6t4dqv3" path="res://Assets/Sprites/Boat/Pointer.png" id="4_ukpak"]
+[ext_resource type="Texture2D" uid="uid://b3xjt80u476g8" path="res://assets/particles/bubble_particle.png" id="3_1f7m8"]
+[ext_resource type="Texture2D" uid="uid://dmocwiutxonas" path="res://assets/sprites/boat/Pointer.png" id="4_ukpak"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cswt3"]
 radius = 9.0
