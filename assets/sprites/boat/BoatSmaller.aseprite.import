@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://dgpg1oeinhq5w"
+path="res://.godot/imported/BoatSmaller.aseprite-fbd830fff9fbea34f55716d9bab0dbbd.res"
+
+[deps]
+
+source_file="res://assets/sprites/boat/BoatSmaller.aseprite"
+dest_files=["res://.godot/imported/BoatSmaller.aseprite-fbd830fff9fbea34f55716d9bab0dbbd.res"]
+
+[params]
+

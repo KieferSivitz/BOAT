@@ -1,8 +1,10 @@
 [gd_scene format=4 uid="uid://jy5kkibyjccd"]
 
-[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_o0bv6"]
-_data = PackedByteArray("AAADAAUAAAABAAAAAAEAAAABAABMAQAAUklGRkQBAABXRUJQVlA4TDgBAAAv/8A/EA8ww+M+mvMf8IBbW3vbBjgKKDkCRuFowGgYBSOwVODBV0AOz5+zXUT0fwLCV7FGqifqkqlRKAlq0oHpUmI2aWEuUvbapZUZUvGSJKs6Rac2HZz6lJy2aXnPLlN22qfVaUzFSQ+N6qP4NpqeecAWbMXEHbCMFUwRS1jGCibugCVswbLdihU7+UW7g120C27FbsWy3YIl7IAFqmAZS1ikSqAydsACtWILdnid1/379/1f9TD+n9D0zMPrbNiOiWrYBRtUFdWxCzYwUQ3r2IZd7HZs2Mmt2jW7ahf8ht2OXew2rGMNC9zALljHKhYGdsEaFrgd27CGveKjYDSm4rRPq9Nlyk7btLxnfUpObTo41Sk6hSlYDal47dLKXKTstUkL06XENOnABCnAo1CXTPVE1Uh94gE=")
-size_override = Vector2(256, 256)
+[ext_resource type="Script" uid="uid://cdwmj41iayb3q" path="res://scenes/player/boat_visuals.gd" id="1_xi716"]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_xi716"]
+_data = PackedByteArray("AAADAAUAAAABAAAAkAAAAJAAAACOBQAAUklGRoYFAABXRUJQVlA4THkFAAAvj8AjEF+gJgDQhP6BKOAlePn4ZJJETSQpDIN/K7jJqaTDAY2ZgEnGTf8MvGYwihcNfOc/AADA/6cx/BZ1xUgybtjeqy2kATrT/sdtI2CPHggtTY7KarficKORy9wuo8nQoy05Gv0I+QNQTkkf8J/p9tKS/d7dptW3AyEAgrh3E9F/B27bRpI8EyGzV2a320ewGBFsKCn4UJCDof4rQfapZZ/jIgBAkxX+11Amk4+7Xf3HbvfFhB91RZ1OJjub3eRB+D1K5wqXZgweaJtQWcPKsXOOsUynKQ9it88uCJEsE+n5lxXFFNMkPukSy/HY8wAAZDyAj4chMgCQbp4ZjGKTLntO3BSwFLuxDHcjcnsUHhdRWOTcycpiKuO+kVxaXLjnsUHCvTjXvx+RwoY5mduce3Xq/F8/8PvWZuTmrYWmE68AgAL3GfGMlMXnnpuy2/ZcHrDPBLixe+m5K7tt6MQ/p7hRdaFHzH8+o9buOQuRovOMe7kNQ2S3pC37l1Z/aKU/zBIv33X1152f9OZXpZU5Q3anOW0JP+s24/5CRCO/G3UJWtMoaA+7axTWupklfgA98rtVW+h2wQ0hwgaVoowH4TXpEhv0DtNViRLbs7GHH39/v/nBR/HtGhWq+95h6lAB3cyz1FMCAM+kgm46oERnHKgVSlT3M+1DBaBurkpUuOChsDvjjSYf3fvNZvOVD1IbowULLvM1Kug4RaHEdhRe5B1KaBXjslaosJDsAF1B6+VDdiisniqF+94HSNNTPGQhl33gHanehyjPtZa+ogKKVCrPA+ybTNNDz2DFDQF65UHUpHSAfZN5T1ZPSemF5kHjHRYuOPOhMlqsiHvvkwsWO4KQLfVDNoDUBE18CIiaSLJBREjJ/uFHDIaCDwU5GOq/EmSfWvY58gehj6Y+fABFxiyCi8BxJh93++Gx9qqHPIjTyc7Bk0in0jLMhqiSSuX5iIf1kanxjtRCDoGpUrgf8aMjSCtUWMjjo24USmxHPB7ShFuTScmdkNoA5SLey8Q0y7JEmqRZlnBnuSpR4YJHo7hpqDl/+fLLbAlME9flm84Y3SgAd8tdJsOv1BL6TLnjvr5dG1f3C79OnXriNK1183MIIiNdYgMKU1ivSpQ/Yws7jpalN63aQrcLftC+5+xh2ELtMZbSoUZdgta9/BfvqC70CWNOVE/lAAB36FelFXAhuZ/vu/rrLgxPceiWNNAfEQor7mzaPdxDyWdkjzPiAQCUHIJ3ucvbBrYCmvdd50FcqP4p1FIQ4hkp9Pk8pGhTfGqoWeQmK3OaNeET7DYUn/I8H0mTeZ4H/ADp3tfsY971zVk/5AH7jFfLva/ZBylomnEWMaKwyENAZFhmr2YWgo5MarUnAZc3m+4sLsKSDC6xtRx7m+KODDeREckykQX3oywiH5Iz6ZO4MEf2kB0hQvpQrzGlh2wAqVHUxIeAqItaskFEFJINJAX/q0Gw/2PCBR/IX76mh8M4pNLDOMQ8z7WWQ/Cdpqd4OARfQevlwyEYJbQifnyvUUHPND96uauAjSYnQkpuf4BJxLJCiereWUSaZYk0SbMsW/JozDsYdTNykC6Bafbi5cvbltrZOJrvrkqj7dnYMckSfaihDwaKpjlhg0pRxkO4bNWWZuNYbhTWupklzNHDzhqXFSodizltCT/r1mEpiz001gbEaYVcAVrpDw4LAA7KHh2F/gQUnZvHXeUIiDl6Gjpxr/JnezQ2i3E0oz2Xvj9EfN7a3xud8CCoof4pehXjEbuHz4zNzXGRm9y11EYxW9kk3P9z5flImszzPI9iYTOVewMdb58RucWYs6OnsMjY8Xlm9ckAkJb5ACiK6TAsxjKdpoOwZEIO4WTmsf+MwwAA")
+size_override = Vector2(144, 144)
 
 [sub_resource type="Animation" id="Animation_4nkhr"]
 length = 0.1
@@ -17,7 +19,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [1]
+"values": [3]
 }
 
 [sub_resource type="Animation" id="Animation_wwgo6"]
@@ -33,7 +35,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [0]
+"values": [1]
 }
 
 [sub_resource type="Animation" id="Animation_s03lp"]
@@ -49,7 +51,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [0]
+"values": [2]
 }
 
 [sub_resource type="Animation" id="Animation_i6qxo"]
@@ -81,7 +83,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [2]
+"values": [5]
 }
 
 [sub_resource type="Animation" id="Animation_m6li1"]
@@ -97,7 +99,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [2]
+"values": [4]
 }
 
 [sub_resource type="Animation" id="Animation_bv4fd"]
@@ -113,7 +115,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [3]
+"values": [6]
 }
 
 [sub_resource type="Animation" id="Animation_kvkru"]
@@ -129,7 +131,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [3]
+"values": [7]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xdjmo"]
@@ -144,14 +146,81 @@ _data = {
 &"W": SubResource("Animation_kvkru")
 }
 
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_xi716"]
+animation = &"W"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_lpccs"]
+animation = &"NW"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_3585g"]
+animation = &"N"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_udulu"]
+animation = &"NE"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ebvnp"]
+animation = &"E"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_3o5ui"]
+animation = &"SE"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_1t4hy"]
+animation = &"S"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ox7h0"]
+animation = &"SW"
+
+[sub_resource type="AnimationNodeBlendSpace2D" id="AnimationNodeBlendSpace2D_xi716"]
+blend_mode = 1
+blend_point_0/node = SubResource("AnimationNodeAnimation_xi716")
+blend_point_0/pos = Vector2(-1, 0)
+blend_point_0/name = &"W"
+blend_point_1/node = SubResource("AnimationNodeAnimation_lpccs")
+blend_point_1/pos = Vector2(-1, -1)
+blend_point_1/name = &"NW"
+blend_point_2/node = SubResource("AnimationNodeAnimation_3585g")
+blend_point_2/pos = Vector2(0, -1)
+blend_point_2/name = &"N"
+blend_point_3/node = SubResource("AnimationNodeAnimation_udulu")
+blend_point_3/pos = Vector2(1, -1)
+blend_point_3/name = &"NE"
+blend_point_4/node = SubResource("AnimationNodeAnimation_ebvnp")
+blend_point_4/pos = Vector2(1, 0)
+blend_point_4/name = &"E"
+blend_point_5/node = SubResource("AnimationNodeAnimation_3o5ui")
+blend_point_5/pos = Vector2(1, 1)
+blend_point_5/name = &"SE"
+blend_point_6/node = SubResource("AnimationNodeAnimation_1t4hy")
+blend_point_6/pos = Vector2(0, 1)
+blend_point_6/name = &"S"
+blend_point_7/node = SubResource("AnimationNodeAnimation_ox7h0")
+blend_point_7/pos = Vector2(-1, 1)
+blend_point_7/name = &"SW"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_lpccs"]
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_3585g"]
+advance_mode = 0
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_lpccs"]
+allow_transition_to_self = true
+states/Rotate/node = SubResource("AnimationNodeBlendSpace2D_xi716")
+states/Rotate/position = Vector2(462, 94)
+transitions = ["Start", "Rotate", SubResource("AnimationNodeStateMachineTransition_lpccs"), "Rotate", "End", SubResource("AnimationNodeStateMachineTransition_3585g")]
+graph_offset = Vector2(-117, -41)
+
 [node name="BoatVisuals" type="Node2D" unique_id=1226310987]
+script = ExtResource("1_xi716")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=594896586]
 texture_filter = 1
-texture = SubResource("PortableCompressedTexture2D_o0bv6")
-hframes = 2
-vframes = 2
+texture = SubResource("PortableCompressedTexture2D_xi716")
+hframes = 3
+vframes = 3
+frame = 1
 metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
 "pending_changes": {}
 }
 metadata/_aseprite_wizard_config_ = {
@@ -165,14 +234,19 @@ metadata/_aseprite_wizard_config_ = {
 "o_ex_p": "",
 "o_folder": "",
 "o_name": "",
-"only_visible": false,
+"only_visible": true,
 "player": "AnimationPlayer",
 "scale": "1.0",
 "slice": "",
-"source": "res://assets/Sprites/Boat/Boat.aseprite",
-"source_uid": 3390782940126868427
+"source": "res://assets/Sprites/Boat/BoatSmaller.aseprite",
+"source_uid": 6541709398001429877
 }
-metadata/_aseprite_wizard_source_file_hash_ = "f14c6071d6d6d2da230dd1ec71735d18"
+metadata/_aseprite_wizard_source_file_hash_ = "ae928966b747be438f35464f2d4f5a49"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1430820190]
 libraries/ = SubResource("AnimationLibrary_xdjmo")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=1227431598]
+tree_root = SubResource("AnimationNodeStateMachine_lpccs")
+anim_player = NodePath("../AnimationPlayer")
+parameters/Rotate/blend_position = Vector2(0, 0)
