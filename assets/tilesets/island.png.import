@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8l33cphodyw"
-path="res://.godot/imported/island.png-a23ba127428e6e95a9ce23673e0c83d3.ctex"
+uid="uid://cqd0ydeotyyn7"
+path="res://.godot/imported/island.png-30229887b9831ff218cec14dccd66ce5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/tilesets/island.png"
-dest_files=["res://.godot/imported/island.png-a23ba127428e6e95a9ce23673e0c83d3.ctex"]
+source_file="res://assets/tilesets/island.png"
+dest_files=["res://.godot/imported/island.png-30229887b9831ff218cec14dccd66ce5.ctex"]
 
 [params]
 
