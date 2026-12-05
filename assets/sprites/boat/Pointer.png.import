@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqvipcmiakg4g"
-path="res://.godot/imported/Pointer.png-94cc1fde04cb186dccfb99e1b4c4f981.ctex"
+uid="uid://bw5jbp6t4dqv3"
+path="res://.godot/imported/Pointer.png-c247f92f90412cc83b172f6bd49f804e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Boat/Pointer.png"
-dest_files=["res://.godot/imported/Pointer.png-94cc1fde04cb186dccfb99e1b4c4f981.ctex"]
+source_file="res://assets/sprites/Boat/Pointer.png"
+dest_files=["res://.godot/imported/Pointer.png-c247f92f90412cc83b172f6bd49f804e.ctex"]
 
 [params]
 

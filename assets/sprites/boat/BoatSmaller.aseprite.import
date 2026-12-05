@@ -2,13 +2,13 @@
 
 importer="aseprite_wizard.plugin.noop"
 type="PackedDataContainer"
-uid="uid://dwg3ql2614f7q"
-path="res://.godot/imported/BoatSmaller.aseprite-cad5bdf9681c510f279734233ebcfe98.res"
+uid="uid://bp0yyrewq1mf3"
+path="res://.godot/imported/BoatSmaller.aseprite-6c8aba27d064b732c9d8fde6344c16de.res"
 
 [deps]
 
-source_file="res://assets/Sprites/Boat/BoatSmaller.aseprite"
-dest_files=["res://.godot/imported/BoatSmaller.aseprite-cad5bdf9681c510f279734233ebcfe98.res"]
+source_file="res://assets/sprites/Boat/BoatSmaller.aseprite"
+dest_files=["res://.godot/imported/BoatSmaller.aseprite-6c8aba27d064b732c9d8fde6344c16de.res"]
 
 [params]
 

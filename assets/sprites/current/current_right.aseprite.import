@@ -2,13 +2,13 @@
 
 importer="aseprite_wizard.plugin.noop"
 type="PackedDataContainer"
-uid="uid://bktk4ap30irs0"
-path="res://.godot/imported/current_right.aseprite-5518b9e4a3ed38d35c684de07e45e25b.res"
+uid="uid://bxby1sapwo6yx"
+path="res://.godot/imported/current_right.aseprite-5502ce110a01e1c48fafec41986e89ed.res"
 
 [deps]
 
-source_file="res://assets/Sprites/current/current_right.aseprite"
-dest_files=["res://.godot/imported/current_right.aseprite-5518b9e4a3ed38d35c684de07e45e25b.res"]
+source_file="res://assets/sprites/current/current_right.aseprite"
+dest_files=["res://.godot/imported/current_right.aseprite-5502ce110a01e1c48fafec41986e89ed.res"]
 
 [params]
 
