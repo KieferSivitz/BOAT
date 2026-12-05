@@ -21,22 +21,23 @@ func get_wind_strength() -> float:
 func is_anchored() -> bool:
     return anchored
 
-func _physics_process(_delta: float) -> void:
+func _physics_process(delta: float) -> void:
     if Input.is_action_pressed("steer-left"):
-        self.rotate(-steer_speed * _delta)
+        self.rotate(-steer_speed * delta)
     if Input.is_action_pressed("steer-right"):
-        self.rotate(steer_speed * _delta)
+        self.rotate(steer_speed * delta)
 
-    self.velocity = get_heading() * self.velocity.length()
+    self.velocity = get_heading() * self.velocity.length() + get_gravity() * delta
+    print(get_gravity())
     var wind_vector = get_heading() * get_wind_strength() * sail_factor * wind_velocity.length() 
 
     if not anchored:
         self.velocity = self.velocity.slerp(wind_vector, 0.01)
     else:
-        self.velocity = self.velocity.slerp(Vector2(), 0.01)
+        self.velocity = self.velocity.slerp(Vector2(), 0.1)
 
     var _collision = move_and_slide()
-    
+
     if self.velocity.length_squared() > 1.0:
         $SternWake.set_emitting(true)
     else:
@@ -45,7 +46,7 @@ func _physics_process(_delta: float) -> void:
 func _input(_event: InputEvent) -> void:
     if _event is InputEventAction:
         return
-    
+
     for action in ["lower-anchor", "raise-anchor"]:
         if _event.is_action_pressed(action):
             var action_event = InputEventAction.new()

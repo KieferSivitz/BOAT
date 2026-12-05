@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://dvjvxc65533r8" path="res://scenes/sail_boat/sail_boat.tscn" id="1_6ulkd"]
 [ext_resource type="Script" uid="uid://xujiw25uw5vq" path="res://scenes/test_map.gd" id="1_fn2sa"]
 [ext_resource type="PackedScene" uid="uid://dshb20bromad4" path="res://scenes/world/world.tscn" id="3_57l66"]
+[ext_resource type="PackedScene" uid="uid://c3bg3pi72aqvl" path="res://scenes/world/current.tscn" id="4_p21b5"]
 
 [node name="TestMap" type="Node2D" unique_id=1128123785]
 script = ExtResource("1_fn2sa")
@@ -30,6 +31,7 @@ layout_mode = 2
 text = "Anchored:"
 
 [node name="SailBoat" parent="." unique_id=1596467102 instance=ExtResource("1_6ulkd")]
+position = Vector2(-115, 81)
 motion_mode = 1
 wind_velocity = Vector2(100, 100)
 boat_mass = 1.0
@@ -37,3 +39,6 @@ boat_mass = 1.0
 [node name="Camera2D" type="Camera2D" parent="SailBoat" unique_id=1214960812]
 
 [node name="World" parent="." unique_id=535593233 instance=ExtResource("3_57l66")]
+
+[node name="Current" parent="World" unique_id=725874864 instance=ExtResource("4_p21b5")]
+position = Vector2(65, -169)
