@@ -8,6 +8,8 @@ var sail_factor: float = 1.0
 var steer_speed: float = 1.0
 @export
 var boat_mass: float = 10.0
+@export 
+var boat_visuals: BoatVisuals
 
 var anchored: bool = true
 
@@ -42,6 +44,7 @@ func _physics_process(delta: float) -> void:
 		$SternWake.set_emitting(true)
 	else:
 		$SternWake.set_emitting(false)
+	boat_visuals.update_dir(velocity)
 
 func _input(_event: InputEvent) -> void:
 	if _event is InputEventAction:
