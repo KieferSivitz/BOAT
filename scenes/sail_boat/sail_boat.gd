@@ -44,7 +44,7 @@ func _physics_process(delta: float) -> void:
         $SternWake.set_emitting(true)
     else:
         $SternWake.set_emitting(false)
-    boat_visuals.update_dir(velocity)
+    boat_visuals.update_dir(Vector2.from_angle(rotation - (PI / 2)) * 100)
 
 func _input(_event: InputEvent) -> void:
     if _event is InputEventAction:
