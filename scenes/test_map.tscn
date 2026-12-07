@@ -42,3 +42,6 @@ boat_mass = 1.0
 
 [node name="Current" parent="World" unique_id=725874864 instance=ExtResource("4_p21b5")]
 position = Vector2(65, -169)
+gravity_point_center = Vector2(0, -1)
+gravity_direction = Vector2(0, -1)
+direction = "up"
