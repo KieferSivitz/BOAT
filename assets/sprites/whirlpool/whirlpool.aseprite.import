@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://28e7llleca42"
+path="res://.godot/imported/whirlpool.aseprite-e62012c8c2f70be07939505679751209.res"
+
+[deps]
+
+source_file="res://assets/sprites/whirlpool/whirlpool.aseprite"
+dest_files=["res://.godot/imported/whirlpool.aseprite-e62012c8c2f70be07939505679751209.res"]
+
+[params]
+

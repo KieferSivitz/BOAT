@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://xujiw25uw5vq" path="res://scenes/test_map.gd" id="1_fn2sa"]
 [ext_resource type="PackedScene" uid="uid://dshb20bromad4" path="res://scenes/world/world.tscn" id="3_57l66"]
 [ext_resource type="PackedScene" uid="uid://c3bg3pi72aqvl" path="res://scenes/world/current.tscn" id="4_p21b5"]
+[ext_resource type="PackedScene" uid="uid://ceeudru84klui" path="res://scenes/world/whirlpool.tscn" id="5_bdpbv"]
 
 [node name="TestMap" type="Node2D" unique_id=1128123785]
 script = ExtResource("1_fn2sa")
@@ -41,4 +42,13 @@ boat_mass = 1.0
 [node name="World" parent="." unique_id=535593233 instance=ExtResource("3_57l66")]
 
 [node name="Current" parent="World" unique_id=725874864 instance=ExtResource("4_p21b5")]
-position = Vector2(65, -169)
+position = Vector2(-131, 299)
+
+[node name="Whirlpool" parent="World" unique_id=641013278 instance=ExtResource("5_bdpbv")]
+position = Vector2(278, -197)
+
+[node name="Current2" parent="World" unique_id=349600220 instance=ExtResource("4_p21b5")]
+position = Vector2(499, 299)
+gravity_point_center = Vector2(0, 1)
+gravity_direction = Vector2(0, 1)
+direction = "down"
