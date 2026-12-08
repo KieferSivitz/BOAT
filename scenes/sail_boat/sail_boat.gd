@@ -20,8 +20,8 @@ var anchored: bool = true
 func get_heading() -> Vector2:
 	return Vector2.UP.rotated(self.rotation)
 
-func get_wind_strength() -> float:
-	var wind_angle = wind_velocity.angle_to(get_heading())
+func get_wind_strength(heading: Vector2, wind: Vector2) -> float:
+	var wind_angle = wind.angle_to(heading)
 	print("wind angle: ", wind_angle)
 	if abs(wind_angle) < (sail_range / 2):
 		print("max wind")
@@ -39,20 +39,26 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_pressed("steer-right"):
 		self.rotate(steer_speed * delta)
 
-	self.velocity = get_heading() * self.velocity.length() + get_gravity() * delta
+	var boat_heading: Vector2 = get_heading()
+	self.velocity = get_heading() * self.velocity.length()
 
 	# velocity from sail
-	var wind_vector = get_heading() * get_wind_strength() * sail_factor * wind_velocity.length()
-	if wind_vector.length() < min_sail_speed:
-		print("min sail")
-		wind_vector = wind_vector.normalized() * min_sail_speed
+	var wind_accel: Vector2 = $Sail.get_gravity()
+	print("sail gravity: ", wind_accel)
+	var wind_vector: Vector2 = wind_accel * delta * get_wind_strength(boat_heading, wind_accel)
 
 	# velocity from current
+	var current_vector: Vector2 = get_gravity() * delta
 
 	# velocity from anchor
 
+	# total velocity
+	var total_vector: Vector2 = self.velocity + wind_vector + current_vector
+	if total_vector.length() < min_sail_speed:
+		total_vector = boat_heading * min_sail_speed
+
 	if not anchored:
-		self.velocity = self.velocity.slerp(wind_vector, 0.01)
+		self.velocity = self.velocity.slerp(total_vector, 0.01)
 	else:
 		self.velocity = self.velocity.slerp(Vector2(), 0.1)
 
@@ -63,6 +69,8 @@ func _physics_process(delta: float) -> void:
 	else:
 		$SternWake.set_emitting(false)
 	boat_visuals.update_dir(Vector2.from_angle(rotation - (PI / 2)) * 100)
+
+	update_debug_gui()
 
 func _input(_event: InputEvent) -> void:
 	if _event is InputEventAction:
@@ -82,3 +90,13 @@ func _unhandled_input(_event: InputEvent) -> void:
 				anchored = true
 			"raise-anchor":
 				anchored = false
+
+func update_debug_gui() -> void:
+	var heading: Vector2 = get_heading()
+	var sail_vector: Vector2 = get_velocity()
+	var wind_vector: Vector2 = $Sail.get_gravity()
+
+	$CanvasLayer/DebugGUI/Heading.set_text("Heading: %v" % heading)
+	$CanvasLayer/DebugGUI/SailVector.set_text("Sail: %s" % sail_vector.length())
+	$CanvasLayer/DebugGUI/WindVector.set_text("Wind: %v" % wind_vector)
+	$CanvasLayer/DebugGUI/Anchored.set_text("Anchored: %s" % anchored)

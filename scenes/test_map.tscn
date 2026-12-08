@@ -4,31 +4,13 @@
 [ext_resource type="Script" uid="uid://xujiw25uw5vq" path="res://scenes/test_map.gd" id="1_fn2sa"]
 [ext_resource type="PackedScene" uid="uid://dshb20bromad4" path="res://scenes/world/world.tscn" id="3_57l66"]
 [ext_resource type="PackedScene" uid="uid://c3bg3pi72aqvl" path="res://scenes/world/current.tscn" id="4_p21b5"]
+[ext_resource type="Texture2D" uid="uid://b3xjt80u476g8" path="res://assets/particles/bubble_particle.png" id="5_bdpbv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cswt3"]
+size = Vector2(1563, 976)
 
 [node name="TestMap" type="Node2D" unique_id=1128123785]
 script = ExtResource("1_fn2sa")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1487285072]
-
-[node name="DebugGUI" type="VBoxContainer" parent="CanvasLayer" unique_id=2037033238]
-offset_right = 163.0
-offset_bottom = 286.0
-
-[node name="Heading" type="Label" parent="CanvasLayer/DebugGUI" unique_id=1705181327]
-layout_mode = 2
-text = "Heading:"
-
-[node name="SailVector" type="Label" parent="CanvasLayer/DebugGUI" unique_id=1266182640]
-layout_mode = 2
-text = "Sail:"
-
-[node name="WindVector" type="Label" parent="CanvasLayer/DebugGUI" unique_id=286536326]
-layout_mode = 2
-text = "Wind:"
-
-[node name="Anchored" type="Label" parent="CanvasLayer/DebugGUI" unique_id=351692310]
-layout_mode = 2
-text = "Anchored:"
 
 [node name="SailBoat" parent="." unique_id=1596467102 instance=ExtResource("1_6ulkd")]
 position = Vector2(-115, 81)
@@ -42,3 +24,25 @@ boat_mass = 1.0
 
 [node name="Current" parent="World" unique_id=725874864 instance=ExtResource("4_p21b5")]
 position = Vector2(65, -169)
+
+[node name="WindZone" type="Area2D" parent="World" unique_id=181364183]
+collision_layer = 128
+collision_mask = 128
+priority = 1
+gravity_space_override = 4
+gravity_point_center = Vector2(0, -1)
+gravity_direction = Vector2(0, -1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World/WindZone" unique_id=150425607]
+position = Vector2(95.5, 51)
+shape = SubResource("RectangleShape2D_cswt3")
+
+[node name="WindEffect" type="CPUParticles2D" parent="." unique_id=1377598149]
+amount = 4
+texture = ExtResource("5_bdpbv")
+lifetime = 5.0
+lifetime_randomness = 0.5
+spread = 1.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 90.0
+initial_velocity_max = 100.0

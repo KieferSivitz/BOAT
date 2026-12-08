@@ -1,13 +1,11 @@
 extends Node2D
 
 func _process(_delta: float) -> void:
-    var boat = $SailBoat
-    var heading: Vector2 = boat.get_heading()
-    var anchored: bool = boat.is_anchored()
-    var sail_vector: Vector2 = boat.get_velocity()
-    var wind_vector: Vector2 = boat.wind_velocity
+	position_wind_particle()
 
-    $CanvasLayer/DebugGUI/Heading.set_text("Heading: %v" % heading)
-    $CanvasLayer/DebugGUI/SailVector.set_text("Sail: %s" % sail_vector.length())
-    $CanvasLayer/DebugGUI/WindVector.set_text("Wind: %v" % wind_vector)
-    $CanvasLayer/DebugGUI/Anchored.set_text("Anchored: %s" % anchored)
+func position_wind_particle() -> void:
+	var view_rect = get_viewport_rect()
+	var view_point = Vector2(randf_range(0.0, view_rect.size.x), randf_range(0.0, view_rect.size.y))
+	var wind_point = view_point * get_viewport().get_canvas_transform().affine_inverse()
+	$WindEffect.set_position(wind_point)
+	$WindEffect.set_direction(Vector2(0, 100).normalized())
