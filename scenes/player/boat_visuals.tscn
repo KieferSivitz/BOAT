@@ -3,11 +3,11 @@
 [ext_resource type="Script" uid="uid://cdwmj41iayb3q" path="res://scenes/player/boat_visuals.gd" id="1_xi716"]
 
 [sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_xi716"]
-_data = PackedByteArray("AAADAAUAAAABAAAAkAAAAJAAAACOBQAAUklGRoYFAABXRUJQVlA4THkFAAAvj8AjEF+gJgDQhP6BKOAlePn4ZJJETSQpDIN/K7jJqaTDAY2ZgEnGTf8MvGYwihcNfOc/AADA/6cx/BZ1xUgybtjeqy2kATrT/sdtI2CPHggtTY7KarficKORy9wuo8nQoy05Gv0I+QNQTkkf8J/p9tKS/d7dptW3AyEAgrh3E9F/B27bRpI8EyGzV2a320ewGBFsKCn4UJCDof4rQfapZZ/jIgBAkxX+11Amk4+7Xf3HbvfFhB91RZ1OJjub3eRB+D1K5wqXZgweaJtQWcPKsXOOsUynKQ9it88uCJEsE+n5lxXFFNMkPukSy/HY8wAAZDyAj4chMgCQbp4ZjGKTLntO3BSwFLuxDHcjcnsUHhdRWOTcycpiKuO+kVxaXLjnsUHCvTjXvx+RwoY5mduce3Xq/F8/8PvWZuTmrYWmE68AgAL3GfGMlMXnnpuy2/ZcHrDPBLixe+m5K7tt6MQ/p7hRdaFHzH8+o9buOQuRovOMe7kNQ2S3pC37l1Z/aKU/zBIv33X1152f9OZXpZU5Q3anOW0JP+s24/5CRCO/G3UJWtMoaA+7axTWupklfgA98rtVW+h2wQ0hwgaVoowH4TXpEhv0DtNViRLbs7GHH39/v/nBR/HtGhWq+95h6lAB3cyz1FMCAM+kgm46oERnHKgVSlT3M+1DBaBurkpUuOChsDvjjSYf3fvNZvOVD1IbowULLvM1Kug4RaHEdhRe5B1KaBXjslaosJDsAF1B6+VDdiisniqF+94HSNNTPGQhl33gHanehyjPtZa+ogKKVCrPA+ybTNNDz2DFDQF65UHUpHSAfZN5T1ZPSemF5kHjHRYuOPOhMlqsiHvvkwsWO4KQLfVDNoDUBE18CIiaSLJBREjJ/uFHDIaCDwU5GOq/EmSfWvY58gehj6Y+fABFxiyCi8BxJh93++Gx9qqHPIjTyc7Bk0in0jLMhqiSSuX5iIf1kanxjtRCDoGpUrgf8aMjSCtUWMjjo24USmxHPB7ShFuTScmdkNoA5SLey8Q0y7JEmqRZlnBnuSpR4YJHo7hpqDl/+fLLbAlME9flm84Y3SgAd8tdJsOv1BL6TLnjvr5dG1f3C79OnXriNK1183MIIiNdYgMKU1ivSpQ/Yws7jpalN63aQrcLftC+5+xh2ELtMZbSoUZdgta9/BfvqC70CWNOVE/lAAB36FelFXAhuZ/vu/rrLgxPceiWNNAfEQor7mzaPdxDyWdkjzPiAQCUHIJ3ucvbBrYCmvdd50FcqP4p1FIQ4hkp9Pk8pGhTfGqoWeQmK3OaNeET7DYUn/I8H0mTeZ4H/ADp3tfsY971zVk/5AH7jFfLva/ZBylomnEWMaKwyENAZFhmr2YWgo5MarUnAZc3m+4sLsKSDC6xtRx7m+KODDeREckykQX3oywiH5Iz6ZO4MEf2kB0hQvpQrzGlh2wAqVHUxIeAqItaskFEFJINJAX/q0Gw/2PCBR/IX76mh8M4pNLDOMQ8z7WWQ/Cdpqd4OARfQevlwyEYJbQifnyvUUHPND96uauAjSYnQkpuf4BJxLJCiereWUSaZYk0SbMsW/JozDsYdTNykC6Bafbi5cvbltrZOJrvrkqj7dnYMckSfaihDwaKpjlhg0pRxkO4bNWWZuNYbhTWupklzNHDzhqXFSodizltCT/r1mEpiz001gbEaYVcAVrpDw4LAA7KHh2F/gQUnZvHXeUIiDl6Gjpxr/JnezQ2i3E0oz2Xvj9EfN7a3xud8CCoof4pehXjEbuHz4zNzXGRm9y11EYxW9kk3P9z5flImszzPI9iYTOVewMdb58RucWYs6OnsMjY8Xlm9ckAkJb5ACiK6TAsxjKdpoOwZEIO4WTmsf+MwwAA")
+_data = PackedByteArray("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")
 size_override = Vector2(144, 144)
 
 [sub_resource type="Animation" id="Animation_4nkhr"]
-length = 0.1
+length = 0.2
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -16,14 +16,14 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = false
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [3]
+"values": [3, 3]
 }
 
 [sub_resource type="Animation" id="Animation_wwgo6"]
-length = 0.1
+length = 0.2
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -32,14 +32,14 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = false
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [1]
+"values": [1, 1]
 }
 
 [sub_resource type="Animation" id="Animation_s03lp"]
-length = 0.1
+length = 0.2
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -48,14 +48,14 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = false
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [2]
+"values": [2, 2]
 }
 
 [sub_resource type="Animation" id="Animation_i6qxo"]
-length = 0.1
+length = 0.2
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -64,14 +64,14 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = false
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [0]
+"values": [0, 0]
 }
 
 [sub_resource type="Animation" id="Animation_nnaws"]
-length = 0.1
+length = 0.2
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -80,14 +80,14 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = false
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [5]
+"values": [5, 5]
 }
 
 [sub_resource type="Animation" id="Animation_m6li1"]
-length = 0.1
+length = 0.2
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -96,14 +96,14 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = false
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [4]
+"values": [4, 4]
 }
 
 [sub_resource type="Animation" id="Animation_bv4fd"]
-length = 0.1
+length = 0.2
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -112,14 +112,14 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = false
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [6]
+"values": [6, 6]
 }
 
 [sub_resource type="Animation" id="Animation_kvkru"]
-length = 0.1
+length = 0.2
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -128,10 +128,10 @@ tracks/0/path = NodePath("Sprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = false
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [7]
+"values": [7, 7]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xdjmo"]
@@ -218,7 +218,6 @@ texture_filter = 1
 texture = SubResource("PortableCompressedTexture2D_xi716")
 hframes = 3
 vframes = 3
-frame = 1
 metadata/_aseprite_wizard_interface_config_ = {
 "layer_section": true,
 "pending_changes": {}
@@ -238,10 +237,10 @@ metadata/_aseprite_wizard_config_ = {
 "player": "AnimationPlayer",
 "scale": "1.0",
 "slice": "",
-"source": "res://assets/Sprites/Boat/BoatSmaller.aseprite",
-"source_uid": 6541709398001429877
+"source": "res://assets/sprites/boat/BoatSmaller.aseprite",
+"source_uid": 7611772253703790298
 }
-metadata/_aseprite_wizard_source_file_hash_ = "ae928966b747be438f35464f2d4f5a49"
+metadata/_aseprite_wizard_source_file_hash_ = "1f30cc9daf6abc9ca381cfb870477e80"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1430820190]
 libraries/ = SubResource("AnimationLibrary_xdjmo")
