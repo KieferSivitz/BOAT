@@ -19,7 +19,7 @@ var anchored: bool = true
 
 func _ready():
 	if hurtbox:
-		hurtbox.area_entered.connect(_area_2d_entered)
+		hurtbox.body_entered.connect(_area_2d_entered)
 	
 
 func get_heading() -> Vector2:

@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://25an5cyt05ae"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_djvyk"]
+radius = 11.0
 
 [node name="Hurtbox" type="Area2D" unique_id=1276947324]
 collision_layer = 2
 collision_mask = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1923654599]
-visible = false
 shape = SubResource("CircleShape2D_djvyk")

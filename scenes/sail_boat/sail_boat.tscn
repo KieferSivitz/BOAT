@@ -31,3 +31,5 @@ position = Vector2(0, -30)
 texture = ExtResource("4_ukpak")
 
 [node name="Hurtbox" parent="." unique_id=1276947324 instance=ExtResource("5_6chgw")]
+
+[editable path="Hurtbox"]
