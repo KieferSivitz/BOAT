@@ -10,8 +10,17 @@ var steer_speed: float = 1.0
 var boat_mass: float = 10.0
 @export 
 var boat_visuals: BoatVisuals
+@export 
+var health: int = 5
+@onready 
+var hurtbox: Area2D = $Hurtbox
 
 var anchored: bool = true
+
+func _ready():
+	if hurtbox:
+		hurtbox.body_entered.connect(_area_2d_entered)
+	
 
 func get_heading() -> Vector2:
 	return Vector2.UP.rotated(self.rotation)
@@ -30,7 +39,7 @@ func _physics_process(delta: float) -> void:
 		self.rotate(steer_speed * delta)
 
 	self.velocity = get_heading() * self.velocity.length() + get_gravity() * delta
-	print(get_gravity())
+	#print(get_gravity())
 	var wind_vector = get_heading() * get_wind_strength() * sail_factor * wind_velocity.length() 
 
 	if not anchored:
@@ -64,3 +73,10 @@ func _unhandled_input(_event: InputEvent) -> void:
 				anchored = true
 			"raise-anchor":
 				anchored = false
+
+func _area_2d_entered(body):
+	health -= 1
+	boat_visuals.take_damage()
+	if health <= 0:
+		print("Loser")
+		health = 5
