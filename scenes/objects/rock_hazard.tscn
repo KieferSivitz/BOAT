@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bw78ml0sy660r"]
+
+[ext_resource type="Texture2D" uid="uid://daim8cktmqdv" path="res://assets/sprites/TX Props.png" id="1_ns8m3"]
+[ext_resource type="PackedScene" uid="uid://tvnxfvgag1yb" path="res://scenes/collision/hitbox.tscn" id="2_j6yf1"]
+
+[node name="RockHazard" type="Node2D" unique_id=1825944778]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=41027700]
+texture = ExtResource("1_ns8m3")
+region_enabled = true
+region_rect = Rect2(160, 480, 32, 32)
+
+[node name="Hitbox" parent="." unique_id=418130616 instance=ExtResource("2_j6yf1")]
