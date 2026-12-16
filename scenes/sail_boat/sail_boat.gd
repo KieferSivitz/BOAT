@@ -14,8 +14,17 @@ var steer_speed: float = 1.0
 var boat_mass: float = 10.0
 @export 
 var boat_visuals: BoatVisuals
+@export 
+var health: int = 5
+@onready 
+var hurtbox: Area2D = $Hurtbox
 
 var anchored: bool = true
+
+func _ready():
+	if hurtbox:
+		hurtbox.body_entered.connect(_area_2d_entered)
+	
 
 func get_heading() -> Vector2:
 	return Vector2.UP.rotated(self.rotation)
@@ -100,3 +109,10 @@ func update_debug_gui() -> void:
 	$CanvasLayer/DebugGUI/SailVector.set_text("Sail: %s" % sail_vector.length())
 	$CanvasLayer/DebugGUI/WindVector.set_text("Wind: %v" % wind_vector)
 	$CanvasLayer/DebugGUI/Anchored.set_text("Anchored: %s" % anchored)
+
+func _area_2d_entered(body):
+	health -= 1
+	boat_visuals.take_damage()
+	if health <= 0:
+		print("Loser")
+		health = 5

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://ceeudru84klui"]
+
+[ext_resource type="Texture2D" uid="uid://oues4n0qmk5s" path="res://assets/sprites/whirlpool/whirlpool.png" id="1_yddb6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_udui5"]
+radius = 128.0
+
+[node name="Whirlpool" type="Area2D" unique_id=641013278]
+gravity_space_override = 1
+gravity_point = true
+gravity_point_center = Vector2(0, 0)
+gravity_direction = Vector2(0, 0)
+gravity = 400.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1561243262]
+shape = SubResource("CircleShape2D_udui5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1105646434]
+position = Vector2(8.34465e-07, -1.2516975e-05)
+scale = Vector2(7.8125, 7.8125)
+texture = ExtResource("1_yddb6")
