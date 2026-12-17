@@ -1,6 +1,6 @@
 extends Area2D
 
-var speed: float = 100
+var speed: float = 150
 var velocity: Vector2 = Vector2.RIGHT
 
 
