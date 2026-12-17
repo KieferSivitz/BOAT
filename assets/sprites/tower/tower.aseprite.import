@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://cstcyh6ekgtod"
+path="res://.godot/imported/tower.aseprite-5bdc1a6ed3b9f80d3fc6f300eb19cd27.res"
+
+[deps]
+
+source_file="res://assets/sprites/tower/tower.aseprite"
+dest_files=["res://.godot/imported/tower.aseprite-5bdc1a6ed3b9f80d3fc6f300eb19cd27.res"]
+
+[params]
+
