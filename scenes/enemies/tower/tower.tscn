@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dpigiqli6bcyq"]
+
+[ext_resource type="Script" uid="uid://u4m17ta683v3" path="res://scenes/enemies/tower/tower.gd" id="1_l2acb"]
+[ext_resource type="PackedScene" uid="uid://jkd2dgoqv4fu" path="res://scenes/enemies/tower/tower_projectile.tscn" id="2_3rwqi"]
+[ext_resource type="Texture2D" uid="uid://ukf1gepfhrvr" path="res://assets/sprites/tower/tower.png" id="2_gqftv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_udui5"]
+size = Vector2(28, 63)
+
+[node name="Tower" type="Area2D" unique_id=1641388847]
+script = ExtResource("1_l2acb")
+tower_projectile = ExtResource("2_3rwqi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1992126011]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_udui5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=648744704]
+texture = ExtResource("2_gqftv")
+
+[node name="Timer" type="Timer" parent="." unique_id=353543940]
+wait_time = 2.0
+autostart = true
+

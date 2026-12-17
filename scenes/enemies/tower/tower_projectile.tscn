@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://jkd2dgoqv4fu"]
+
+[ext_resource type="Script" uid="uid://ctu4sqjtovg6x" path="res://scenes/enemies/tower/tower_projectile.gd" id="1_kpgsw"]
+[ext_resource type="Texture2D" uid="uid://bvrhh8lb2xinh" path="res://assets/sprites/tower/tower_projectile.png" id="1_oia80"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kddbv"]
+size = Vector2(30, 6)
+
+[node name="TowerProjectile" type="Area2D" unique_id=1932365808]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_kpgsw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1242579711]
+shape = SubResource("RectangleShape2D_kddbv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1919345692]
+texture = ExtResource("1_oia80")

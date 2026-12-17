@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://daim8cktmqdv" path="res://assets/sprites/TX Props.png" id="6_kddbv"]
 [ext_resource type="PackedScene" uid="uid://ceeudru84klui" path="res://scenes/world/whirlpool.tscn" id="6_pw728"]
 [ext_resource type="TileSet" uid="uid://dqwc75i6b2pk6" path="res://tiles/different_sand.tres" id="6_ss0f2"]
+[ext_resource type="PackedScene" uid="uid://dpigiqli6bcyq" path="res://scenes/enemies/tower/tower.tscn" id="7_kddbv"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pw728"]
 texture = ExtResource("6_kddbv")
@@ -189,3 +190,6 @@ tile_set = SubResource("TileSet_djvyk")
 
 [node name="Whirlpool" parent="." unique_id=641013278 instance=ExtResource("6_pw728")]
 position = Vector2(832, 64)
+
+[node name="Tower" parent="." unique_id=1641388847 instance=ExtResource("7_kddbv")]
+position = Vector2(170, 23)

@@ -1,25 +1,31 @@
 extends CharacterBody2D
 
+signal damaged(amount)
+
 @export
 var wind_velocity: Vector2 = Vector2()
 @export_range(0.0, 1.0)
 var sail_factor: float = 1.0
-@export 
+@export
 var steer_speed: float = 1.0
 @export
 var boat_mass: float = 10.0
-@export 
+@export
 var boat_visuals: BoatVisuals
-@export 
+@export
 var health: int = 5
-@onready 
+@onready
 var hurtbox: Area2D = $Hurtbox
 
 var anchored: bool = true
 
 func _ready():
+	add_to_group("player")
+	damaged.connect(_take_damage)
+
 	if hurtbox:
-		hurtbox.body_entered.connect(_area_2d_entered)
+		hurtbox.body_entered.connect(_body_2d_entered)
+		hurtbox.area_entered.connect(_area_2d_entered)
 	
 
 func get_heading() -> Vector2:
@@ -74,8 +80,14 @@ func _unhandled_input(_event: InputEvent) -> void:
 			"raise-anchor":
 				anchored = false
 
-func _area_2d_entered(body):
-	health -= 1
+func _area_2d_entered(_body):
+	damaged.emit(2)
+
+func _body_2d_entered(_body):
+	damaged.emit(1)
+
+func _take_damage(amount):
+	health -= amount
 	boat_visuals.take_damage()
 	if health <= 0:
 		print("Loser")
