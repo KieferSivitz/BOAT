@@ -2,10 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://dvjvxc65533r8" path="res://scenes/sail_boat/sail_boat.tscn" id="1_6ulkd"]
 [ext_resource type="Script" uid="uid://xujiw25uw5vq" path="res://scenes/test_map.gd" id="1_fn2sa"]
+[ext_resource type="Script" uid="uid://b15wfb6fnbqtv" path="res://ui/inventory/inventories.gd" id="2_6gsqv"]
+[ext_resource type="PackedScene" uid="uid://digianxle63sg" path="res://ui/inventory/inventory_ui.tscn" id="2_kddbv"]
 [ext_resource type="PackedScene" uid="uid://c3bg3pi72aqvl" path="res://scenes/world/current.tscn" id="4_p21b5"]
+[ext_resource type="PackedScene" uid="uid://dnaiiwhetlo5j" path="res://ui/inventory/inventory_ui_slot.tscn" id="4_u56q5"]
 [ext_resource type="Texture2D" uid="uid://daim8cktmqdv" path="res://assets/sprites/TX Props.png" id="6_kddbv"]
 [ext_resource type="PackedScene" uid="uid://ceeudru84klui" path="res://scenes/world/whirlpool.tscn" id="6_pw728"]
 [ext_resource type="TileSet" uid="uid://dqwc75i6b2pk6" path="res://tiles/different_sand.tres" id="6_ss0f2"]
+[ext_resource type="Resource" uid="uid://ccywg58cliwrv" path="res://ui/inventory/player_inventory.tres" id="6_u56q5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pw728"]
 texture = ExtResource("6_kddbv")
@@ -160,11 +164,48 @@ text = "Anchored:"
 layout_mode = 2
 text = "Health"
 
+[node name="Inventory" type="Control" parent="CanvasLayer" unique_id=1092035911]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_6gsqv")
+
+[node name="InventoryUI" parent="CanvasLayer/Inventory" unique_id=1398689821 node_paths=PackedStringArray("player") instance=ExtResource("2_kddbv")]
+visible = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 422.0
+offset_top = 16.0
+offset_right = 584.0
+offset_bottom = 100.0
+grow_horizontal = 0
+player = NodePath("../../../SailBoat")
+
+[node name="ItemInHandSlot" parent="CanvasLayer/Inventory" unique_id=775649467 instance=ExtResource("4_u56q5")]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="ItemBackground" parent="CanvasLayer/Inventory/ItemInHandSlot" index="0" unique_id=1853717424]
+visible = false
+
+[node name="CenterContainer" parent="CanvasLayer/Inventory/ItemInHandSlot" index="1" unique_id=1187827608]
+mouse_filter = 2
+
+[node name="Panel" parent="CanvasLayer/Inventory/ItemInHandSlot/CenterContainer" index="0" unique_id=1781090415]
+mouse_filter = 2
+
+[node name="PanelContainer" parent="CanvasLayer/Inventory/ItemInHandSlot" index="2" unique_id=1915832931]
+mouse_filter = 2
+
 [node name="SailBoat" parent="." unique_id=1596467102 instance=ExtResource("1_6ulkd")]
 position = Vector2(-115, 81)
 motion_mode = 1
 wind_velocity = Vector2(100, 100)
 boat_mass = 1.0
+inventory = ExtResource("6_u56q5")
 
 [node name="Camera2D" type="Camera2D" parent="SailBoat" unique_id=1214960812]
 
@@ -189,3 +230,5 @@ tile_set = SubResource("TileSet_djvyk")
 
 [node name="Whirlpool" parent="." unique_id=641013278 instance=ExtResource("6_pw728")]
 position = Vector2(832, 64)
+
+[editable path="CanvasLayer/Inventory/ItemInHandSlot"]

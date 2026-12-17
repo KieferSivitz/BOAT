@@ -1,4 +1,5 @@
 extends CharacterBody2D
+class_name SailBoat
 
 @export
 var wind_velocity: Vector2 = Vector2()
@@ -14,13 +15,17 @@ var boat_visuals: BoatVisuals
 var health: int = 5
 @onready 
 var hurtbox: Area2D = $Hurtbox
+@export 
+var inventory: Inventory
 
 var anchored: bool = true
 
 func _ready():
 	if hurtbox:
 		hurtbox.body_entered.connect(_area_2d_entered)
-	
+	ItemFactory.init()
+	var new_item = ItemFactory.instantiate(ItemsList.ITEMS_ENUM.APPLE)
+	inventory.insert(new_item.duplicate())
 
 func get_heading() -> Vector2:
 	return Vector2.UP.rotated(self.rotation)
