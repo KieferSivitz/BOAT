@@ -131,40 +131,20 @@ physics_layer_0/collision_layer = 5
 physics_layer_0/collision_mask = 2
 sources/0 = SubResource("TileSetAtlasSource_pw728")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jgmeq"]
+size = Vector2(1481, 1342)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ss0f2"]
+size = Vector2(2500, 800)
+
 [node name="TestMap" type="Node2D" unique_id=1128123785]
 script = ExtResource("1_fn2sa")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1487285072]
-
-[node name="DebugGUI" type="VBoxContainer" parent="CanvasLayer" unique_id=2037033238]
-offset_right = 163.0
-offset_bottom = 286.0
-
-[node name="Heading" type="Label" parent="CanvasLayer/DebugGUI" unique_id=1705181327]
-layout_mode = 2
-text = "Heading:"
-
-[node name="SailVector" type="Label" parent="CanvasLayer/DebugGUI" unique_id=1266182640]
-layout_mode = 2
-text = "Sail:"
-
-[node name="WindVector" type="Label" parent="CanvasLayer/DebugGUI" unique_id=286536326]
-layout_mode = 2
-text = "Wind:"
-
-[node name="Anchored" type="Label" parent="CanvasLayer/DebugGUI" unique_id=351692310]
-layout_mode = 2
-text = "Anchored:"
-
-[node name="Health" type="Label" parent="CanvasLayer/DebugGUI" unique_id=115219746]
-layout_mode = 2
-text = "Health"
 
 [node name="SailBoat" parent="." unique_id=1596467102 instance=ExtResource("1_6ulkd")]
 position = Vector2(-115, 81)
 motion_mode = 1
-wind_velocity = Vector2(0, 100)
-boat_mass = 1.0
+default_wind_vector = Vector2(100, 0)
+boat_mass = 100.0
 
 [node name="Camera2D" type="Camera2D" parent="SailBoat" unique_id=1214960812]
 
@@ -189,3 +169,43 @@ tile_set = SubResource("TileSet_djvyk")
 
 [node name="Whirlpool" parent="." unique_id=641013278 instance=ExtResource("6_pw728")]
 position = Vector2(832, 64)
+
+[node name="WestWind" type="Area2D" parent="." unique_id=1469677699]
+collision_layer = 128
+collision_mask = 128
+priority = 1
+gravity_space_override = 2
+gravity_point_center = Vector2(1, 0)
+gravity_direction = Vector2(1, 0)
+gravity = 100.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WestWind" unique_id=261066174]
+position = Vector2(93.5, 28)
+shape = SubResource("RectangleShape2D_jgmeq")
+
+[node name="EastWind" type="Area2D" parent="." unique_id=223410661]
+position = Vector2(1486, 0)
+collision_layer = 128
+collision_mask = 128
+priority = 1
+gravity_space_override = 2
+gravity_point_center = Vector2(-0.707, 0.707)
+gravity_direction = Vector2(-0.707, 0.707)
+gravity = 100.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EastWind" unique_id=1301199819]
+position = Vector2(93.5, 28)
+shape = SubResource("RectangleShape2D_jgmeq")
+
+[node name="SouthWind" type="Area2D" parent="." unique_id=1433217941]
+position = Vector2(848, 780)
+collision_layer = 128
+collision_mask = 128
+priority = 1
+gravity_space_override = 2
+gravity_point_center = Vector2(0, -1)
+gravity_direction = Vector2(0, -1)
+gravity = 100.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SouthWind" unique_id=1405067137]
+shape = SubResource("RectangleShape2D_ss0f2")

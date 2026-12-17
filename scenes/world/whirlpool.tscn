@@ -6,6 +6,8 @@
 radius = 128.0
 
 [node name="Whirlpool" type="Area2D" unique_id=641013278]
+collision_layer = 64
+collision_mask = 64
 gravity_space_override = 1
 gravity_point = true
 gravity_point_center = Vector2(0, 0)
