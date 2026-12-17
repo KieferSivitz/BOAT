@@ -1,9 +1,8 @@
 [gd_resource type="Resource" script_class="Inventory" format=3 uid="uid://ccywg58cliwrv"]
 
-[ext_resource type="Script" uid="uid://d3qlu4nu16dey" path="res://ui/inventory/inventory.gd" id="1_xow07"]
-[ext_resource type="Script" uid="uid://b0ufe2cljje08" path="res://items/Item.gd" id="2_xow07"]
-[ext_resource type="Resource" uid="uid://cgfvlk5qrywl6" path="res://items/item_resources/apple.tres" id="3_10rt2"]
+[ext_resource type="Script" uid="uid://d3qlu4nu16dey" path="res://ui/inventory/inventory.gd" id="1_5wq4c"]
+[ext_resource type="Script" uid="uid://b0ufe2cljje08" path="res://items/Item.gd" id="2_ymqmu"]
 
 [resource]
-script = ExtResource("1_xow07")
-slots = Array[ExtResource("2_xow07")]([ExtResource("3_10rt2"), null, null, null, null, null, null, null, null, null, null, null])
+script = ExtResource("1_5wq4c")
+slots = Array[ExtResource("2_ymqmu")]([null, null, null, null, null, null, null, null, null, null, null])

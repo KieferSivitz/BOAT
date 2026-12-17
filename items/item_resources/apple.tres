@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Item" format=3 uid="uid://cgfvlk5qrywl6"]
 
 [ext_resource type="Texture2D" uid="uid://pdfd3ukci5br" path="res://items/item_sheet.png" id="1_akotp"]
-[ext_resource type="Script" uid="uid://b0ufe2cljje08" path="res://items/Item.gd" id="2_r006n"]
+[ext_resource type="Script" uid="uid://b0ufe2cljje08" path="res://items/Item.gd" id="2_akotp"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mobtf"]
 atlas = ExtResource("1_akotp")
@@ -9,7 +9,8 @@ region = Rect2(0, 0, 16, 16)
 
 [resource]
 resource_local_to_scene = true
-script = ExtResource("2_r006n")
+script = ExtResource("2_akotp")
+count = 2
 item_name = "Apple"
 item_type = 1
 icon = SubResource("AtlasTexture_mobtf")
