@@ -8,6 +8,8 @@ signal is_opened
 signal is_closed
 
 func _ready():
+	if player and player.inventory:
+		player.inventory.update.connect(update_slots)
 	update_slots()
 	open()
 
