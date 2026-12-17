@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://b3g8hyp8upp2w"
+path="res://.godot/imported/ui_slot.aseprite-7bf9fb5e974dedec9309a9123bba9c13.res"
+
+[deps]
+
+source_file="res://ui/inventory/ui_slot.aseprite"
+dest_files=["res://.godot/imported/ui_slot.aseprite-7bf9fb5e974dedec9309a9123bba9c13.res"]
+
+[params]
+

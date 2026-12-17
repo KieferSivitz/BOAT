@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://dnaiiwhetlo5j"]
+
+[ext_resource type="Texture2D" uid="uid://dvpo6yv8x2vio" path="res://ui/inventory-slot.png" id="1_2xr5b"]
+[ext_resource type="Theme" uid="uid://du5fdnle8k5dy" path="res://ui/SmallFontTheme.tres" id="1_hedw3"]
+[ext_resource type="Script" uid="uid://gmndl05wfxf3" path="res://ui/inventory_ui_slot.gd" id="1_vxsx4"]
+[ext_resource type="Script" uid="uid://c5gtf0qecicsc" path="res://ui/mouse_over_tooltip.gd" id="4_noa0x"]
+[ext_resource type="FontFile" uid="uid://bperdwitoogga" path="res://ui/Micro5-Regular.ttf" id="6_qfukp"]
+[ext_resource type="Texture2D" uid="uid://cu2mi35dtk0o8" path="res://ui/StartMenu.png" id="6_rl7t0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hedw3"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_fo5jd"]
+font_size = 8
+
+[sub_resource type="Theme" id="Theme_7je8u"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rl7t0"]
+texture = ExtResource("6_rl7t0")
+
+[sub_resource type="LabelSettings" id="LabelSettings_noa0x"]
+font = ExtResource("6_qfukp")
+font_size = 12
+
+[node name="InventoryUISlot" type="Panel" unique_id=775649467 node_paths=PackedStringArray("item_visual")]
+process_mode = 3
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(16, 16)
+offset_right = 16.0
+offset_bottom = 16.0
+theme = ExtResource("1_hedw3")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_hedw3")
+script = ExtResource("1_vxsx4")
+item_visual = NodePath("CenterContainer/Panel/ItemDisplay")
+
+[node name="ItemBackground" type="Sprite2D" parent="." unique_id=1853717424]
+texture = ExtResource("1_2xr5b")
+centered = false
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1187827608]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 0
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 17.0
+offset_bottom = 17.0
+
+[node name="Panel" type="Panel" parent="CenterContainer" unique_id=1781090415]
+layout_mode = 2
+
+[node name="ItemDisplay" type="Sprite2D" parent="CenterContainer/Panel" unique_id=1455263327]
+
+[node name="Label" type="Label" parent="CenterContainer/Panel" unique_id=1485323782]
+custom_minimum_size = Vector2(21, 23)
+layout_mode = 0
+offset_left = -3.0
+offset_top = 3.0
+offset_right = 19.0
+offset_bottom = 26.0
+scale = Vector2(0.5, 0.5)
+label_settings = SubResource("LabelSettings_fo5jd")
+horizontal_alignment = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1915832931]
+process_mode = 3
+visible = false
+z_index = 1
+layout_mode = 0
+offset_left = 17.0
+offset_top = -39.0
+offset_right = 57.0
+offset_bottom = -20.0
+pivot_offset_ratio = Vector2(0, 1)
+theme = SubResource("Theme_7je8u")
+theme_override_styles/panel = SubResource("StyleBoxTexture_rl7t0")
+script = ExtResource("4_noa0x")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1079672149]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer" unique_id=147340921]
+layout_mode = 2
+text = "Test"
+label_settings = SubResource("LabelSettings_noa0x")
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]

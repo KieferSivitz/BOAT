@@ -32,7 +32,12 @@ folder_colors={
 "res://Assets/Sprites/": "purple",
 "res://Assets/Sprites/Boat/": "orange",
 "res://Assets/Sprites/Player/": "teal",
-"res://Assets/tilesets/": "blue"
+"res://Assets/tilesets/": "blue",
+"res://assets/": "red",
+"res://items/": "green",
+"res://scenes/": "purple",
+"res://tiles/": "orange",
+"res://ui/": "yellow"
 }
 
 [input]

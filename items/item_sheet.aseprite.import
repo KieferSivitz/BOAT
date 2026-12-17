@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://vko1yk3cws17"
+path="res://.godot/imported/item_sheet.aseprite-a4624e7089ab16f56005442845b6e6ca.res"
+
+[deps]
+
+source_file="res://items/item_sheet.aseprite"
+dest_files=["res://.godot/imported/item_sheet.aseprite-a4624e7089ab16f56005442845b6e6ca.res"]
+
+[params]
+
