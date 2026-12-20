@@ -64,11 +64,15 @@ text = "SailState:"
 
 [node name="SailVector" type="Label" parent="CanvasLayer/DebugGUI" unique_id=1944174340]
 layout_mode = 2
-text = "Sail:"
+text = "Speed:"
 
 [node name="WindVector" type="Label" parent="CanvasLayer/DebugGUI" unique_id=1504746191]
 layout_mode = 2
 text = "Wind:"
+
+[node name="CurrentVector" type="Label" parent="CanvasLayer/DebugGUI" unique_id=395905082]
+layout_mode = 2
+text = "Current:"
 
 [node name="Anchored" type="Label" parent="CanvasLayer/DebugGUI" unique_id=1536246967]
 layout_mode = 2

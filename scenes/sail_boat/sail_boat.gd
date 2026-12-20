@@ -43,8 +43,8 @@ func get_wind_strength(heading: Vector2, wind: Vector2) -> float:
 	return wind_strength
 
 func get_current_strength(heading: Vector2, current: Vector2) -> float:
-	var current_angle = current.angle_to(heading)
-	var current_strength = sin(current_angle) * (1.0 - PI/6) + (PI/6)
+	var current_angle = abs(current.angle_to(heading))
+	var current_strength = (sin(current_angle) + 1.0) / 2.0
 	return current_strength
 
 func is_anchored() -> bool:
@@ -122,6 +122,7 @@ func update_debug_gui() -> void:
 	var heading: Vector2 = get_heading()
 	var sail_vector: Vector2 = get_velocity()
 	var wind_vector: Vector2 = $Sail.get_gravity()
+	var current_vector: Vector2 = $Keel.get_gravity()
 	var state_string = "half"
 	if sail_state >= 1.0:
 		state_string = "full"
@@ -130,8 +131,9 @@ func update_debug_gui() -> void:
 
 	$CanvasLayer/DebugGUI/Heading.set_text("Heading: %v" % heading)
 	$CanvasLayer/DebugGUI/SailState.set_text("Sail State: %s" % state_string)
-	$CanvasLayer/DebugGUI/SailVector.set_text("Sail: %s" % sail_vector.length())
+	$CanvasLayer/DebugGUI/SailVector.set_text("Speed: %s" % sail_vector.length())
 	$CanvasLayer/DebugGUI/WindVector.set_text("Wind: %v" % wind_vector)
+	$CanvasLayer/DebugGUI/CurrentVector.set_text("Current: %v" % current_vector)
 	$CanvasLayer/DebugGUI/Anchored.set_text("Anchored: %s" % anchored)
 
 func set_wind_indicator(boat_heading: Vector2, wind_heading: Vector2):
