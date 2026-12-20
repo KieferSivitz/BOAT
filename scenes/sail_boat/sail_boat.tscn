@@ -3,10 +3,14 @@
 [ext_resource type="Script" uid="uid://dsaxy6ke3pvyr" path="res://scenes/sail_boat/sail_boat.gd" id="1_0f8tw"]
 [ext_resource type="PackedScene" uid="uid://jy5kkibyjccd" path="res://scenes/player/boat_visuals.tscn" id="2_n44nv"]
 [ext_resource type="Texture2D" uid="uid://b3xjt80u476g8" path="res://assets/particles/bubble_particle.png" id="3_1f7m8"]
-[ext_resource type="Texture2D" uid="uid://dmocwiutxonas" path="res://assets/sprites/boat/Pointer.png" id="4_ukpak"]
+[ext_resource type="Texture2D" uid="uid://dmocwiutxonas" path="res://assets/sprites/boat/boat-pointer.png" id="4_ukpak"]
 [ext_resource type="PackedScene" uid="uid://25an5cyt05ae" path="res://scenes/collision/hurtbox.tscn" id="5_6chgw"]
+[ext_resource type="Texture2D" uid="uid://brh2iksc1rjpo" path="res://assets/sprites/boat/wind-pointer.png" id="5_ruyaj"]
+[ext_resource type="Texture2D" uid="uid://bsceekif0um63" path="res://assets/sprites/boat/current-pointer.png" id="7_b80ui"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ukpak"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cswt3"]
 
 [node name="SailBoat" type="CharacterBody2D" unique_id=1596467102 node_paths=PackedStringArray("boat_visuals")]
 script = ExtResource("1_0f8tw")
@@ -26,10 +30,68 @@ gravity = Vector2(0, 0)
 initial_velocity_min = 1.0
 initial_velocity_max = 5.0
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=554368372]
+[node name="HeadingIndicator" type="Sprite2D" parent="." unique_id=554368372]
 position = Vector2(0, -30)
 texture = ExtResource("4_ukpak")
 
+[node name="Sail" type="CharacterBody2D" parent="." unique_id=722503099]
+disable_mode = 2
+collision_layer = 128
+collision_mask = 128
+motion_mode = 1
+platform_floor_layers = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sail" unique_id=1728274744]
+shape = SubResource("CircleShape2D_cswt3")
+
+[node name="WindIndicator" type="Sprite2D" parent="Sail" unique_id=601533599]
+texture = ExtResource("5_ruyaj")
+offset = Vector2(0, -30)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1288429650]
+
+[node name="DebugGUI" type="VBoxContainer" parent="CanvasLayer" unique_id=1263137301]
+offset_right = 163.0
+offset_bottom = 286.0
+
+[node name="Heading" type="Label" parent="CanvasLayer/DebugGUI" unique_id=946358651]
+layout_mode = 2
+text = "Heading:"
+
+[node name="SailState" type="Label" parent="CanvasLayer/DebugGUI" unique_id=1152094672]
+layout_mode = 2
+text = "SailState:"
+
+[node name="SailVector" type="Label" parent="CanvasLayer/DebugGUI" unique_id=1944174340]
+layout_mode = 2
+text = "Speed:"
+
+[node name="WindVector" type="Label" parent="CanvasLayer/DebugGUI" unique_id=1504746191]
+layout_mode = 2
+text = "Wind:"
+
+[node name="CurrentVector" type="Label" parent="CanvasLayer/DebugGUI" unique_id=395905082]
+layout_mode = 2
+text = "Current:"
+
+[node name="Anchored" type="Label" parent="CanvasLayer/DebugGUI" unique_id=1536246967]
+layout_mode = 2
+text = "Anchored:"
+
 [node name="Hurtbox" parent="." unique_id=1276947324 instance=ExtResource("5_6chgw")]
+
+[node name="Keel" type="CharacterBody2D" parent="." unique_id=1108117063]
+disable_mode = 2
+collision_layer = 64
+collision_mask = 64
+motion_mode = 1
+platform_floor_layers = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Keel" unique_id=2138795622]
+shape = SubResource("CircleShape2D_cswt3")
+
+[node name="CurrentIndicator" type="Sprite2D" parent="Keel" unique_id=413349066]
+texture = ExtResource("7_b80ui")
+offset = Vector2(0, -30)
 
 [editable path="Hurtbox"]
