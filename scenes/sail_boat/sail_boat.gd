@@ -51,13 +51,13 @@ func _physics_process(delta: float) -> void:
 		self.rotate(steer_speed * delta)
 
 	var boat_heading: Vector2 = get_heading()
-	self.velocity = get_heading() * self.velocity.length()
 
 	# velocity from sail
 	var wind_vector: Vector2 = $Sail.get_gravity()
 	if wind_vector == Vector2():
 		wind_vector = default_wind_vector
 	var adj_wind_vector: Vector2 = wind_vector * get_wind_strength(boat_heading, wind_vector) * sail_efficiency * sail_state
+	adj_wind_vector = get_heading() * adj_wind_vector.length()
 	set_wind_indicator(boat_heading, wind_vector)
 
 	# velocity from current
@@ -73,7 +73,7 @@ func _physics_process(delta: float) -> void:
 		total_vector = boat_heading * min_sail_speed
 
 	# boat mass
-	var mass_step_factor: float = 1.0 / (boat_mass + 1.0)
+	var mass_step_factor: float = 2.0 / (boat_mass + 1.0)
 	print("boat mass factor: ", mass_step_factor)
 
 	if not anchored:
