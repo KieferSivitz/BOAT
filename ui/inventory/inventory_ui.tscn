@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://digianxle63sg"]
+
+[ext_resource type="Script" uid="uid://bu6666c8oel0h" path="res://ui/inventory/inventory_ui.gd" id="1_o2sbm"]
+[ext_resource type="Texture2D" uid="uid://diu08f33f12h1" path="res://ui/inventory/inventory-background.png" id="2_10puu"]
+[ext_resource type="PackedScene" uid="uid://dnaiiwhetlo5j" path="res://ui/inventory/inventory_ui_slot.tscn" id="3_ka18b"]
+[ext_resource type="Texture2D" uid="uid://pdfd3ukci5br" path="res://items/item_sheet.png" id="4_80bpo"]
+[ext_resource type="Script" uid="uid://b0ufe2cljje08" path="res://items/Item.gd" id="5_ihvlr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mobtf"]
+atlas = ExtResource("4_80bpo")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="Resource" id="Resource_80bpo"]
+resource_local_to_scene = true
+script = ExtResource("5_ihvlr")
+item_name = "Coin"
+item_type = null
+icon = SubResource("AtlasTexture_mobtf")
+metadata/_custom_type_script = "uid://b0ufe2cljje08"
+
+[node name="InventoryUI" type="Control" unique_id=1398689821]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 64.0
+offset_bottom = 88.0
+script = ExtResource("1_o2sbm")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=937805572]
+layout_mode = 0
+offset_right = 64.0
+offset_bottom = 86.0
+texture = ExtResource("2_10puu")
+patch_margin_left = 6
+patch_margin_top = 6
+patch_margin_right = 6
+patch_margin_bottom = 6
+
+[node name="GridContainer" type="GridContainer" parent="NinePatchRect" unique_id=1069506813]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -29.0
+offset_top = -39.0
+offset_right = 27.0
+offset_bottom = 37.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 3
+
+[node name="InventoryUISlot1" parent="NinePatchRect/GridContainer" unique_id=1477888168 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
+currentItemSlot = SubResource("Resource_80bpo")
+
+[node name="InventoryUISlot2" parent="NinePatchRect/GridContainer" unique_id=86952427 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
+
+[node name="InventoryUISlot3" parent="NinePatchRect/GridContainer" unique_id=118089477 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
+
+[node name="InventoryUISlot4" parent="NinePatchRect/GridContainer" unique_id=1019423873 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
+
+[node name="InventoryUISlot5" parent="NinePatchRect/GridContainer" unique_id=310305018 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
+
+[node name="InventoryUISlot6" parent="NinePatchRect/GridContainer" unique_id=958367768 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
+
+[node name="InventoryUISlot7" parent="NinePatchRect/GridContainer" unique_id=731235959 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
+
+[node name="InventoryUISlot8" parent="NinePatchRect/GridContainer" unique_id=1335851460 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
+
+[node name="InventoryUISlot9" parent="NinePatchRect/GridContainer" unique_id=650745482 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
+
+[node name="InventoryUISlot10" parent="NinePatchRect/GridContainer" unique_id=1788759902 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
+
+[node name="InventoryUISlot11" parent="NinePatchRect/GridContainer" unique_id=789910218 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
+
+[node name="InventoryUISlot12" parent="NinePatchRect/GridContainer" unique_id=252426516 instance=ExtResource("3_ka18b")]
+layout_mode = 2
+theme = null
